@@ -1,1 +1,16 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="180" viewBox="0 0 1100 180">
+  <rect width="100%" height="100%" fill="#080B12"/>
+  <text x="50%" y="53%" text-anchor="middle"
+        dominant-baseline="middle"
+        font-family="monospace"
+        font-size="76"
+        font-weight="bold"
+        letter-spacing="5"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="2"
+        stroke-dasharray="1 5"
+        stroke-linecap="round">ABHISHEK SAHOO</text>
+</svg>
+
