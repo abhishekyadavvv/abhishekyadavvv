@@ -11,8 +11,12 @@
   <img src="https://streak-stats.demolab.com/?user=abhishekyadavvv&theme=radical&hide_border=true" alt="GitHub Streak" height="195" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abhishekyadavvv/abhishekyadavvv/main/stats-header.svg?v=4" alt="GitHub Stats & Activity" width="100%" />
 </p>
+
 
 <p align="center">
   <img src="./contribution-activity.svg" alt="Contribution Activity" width="100%" />
 </p>
+
