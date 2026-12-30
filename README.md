@@ -12,9 +12,11 @@
 </p>
 
 <p align="center">
-  <img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishekyadavvv&theme=react-dark&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishekyadavvv&theme=react-dark&hide_border=true&area=true)" alt="Contribution Activity Graph" width="100%" />
+  <img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/...](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/...)" alt="Contribution Activity Graph" width="100%" />
+</p>
+
 </p>
 
 <p align="center">
-  <img src="[https://github-profile-trophy.vercel.app/?username=abhishekyadavvv&theme=radical&no-frame=true&column=6&margin-w=10](https://github-profile-trophy.vercel.app/?username=abhishekyadavvv&theme=radical&no-frame=true&column=6&margin-w=10)" alt="GitHub Trophies" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishekyadavvv&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&area_color=fe428e&hide_border=true&v=1" alt="Contribution Activity Graph" width="100%" />
 </p>
