@@ -11,10 +11,6 @@
   <img src="https://streak-stats.demolab.com/?user=abhishekyadavvv&theme=radical&hide_border=true" alt="GitHub Streak" height="195" />
 </p>
 
-<p align="center">
-  <img src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/...](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/...)" alt="Contribution Activity Graph" width="100%" />
-</p>
-
 </p>
 
 <p align="center">
