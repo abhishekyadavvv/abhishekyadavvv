@@ -1,7 +1,61 @@
-<p align="center">
-<img src="./stats-header.svg" alt="GitHub Stats & Activity" width="100%" />
-</p>
-<p align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=abhishekyadavvv&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="GitHub Stats" height="195" />
-<img src="https://streak-stats.demolab.com/?user=abhishekyadavvv&theme=radical&hide_border=true" alt="GitHub Streak" height="195" />
-</p>
+<svg width="920" height="104" viewBox="0 0 920 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff4d94" />
+      <stop offset="42%" stop-color="#d63384" stop-opacity="0.85" />
+      <stop offset="72%" stop-color="#4a254f" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#2a243d" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <radialGradient id="leftGlow" cx="12%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#ff2e88" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#6b1d4a" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#141321" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="bottomAccent" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff4d94" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#ff4d94" stop-opacity="0.95" />
+      <stop offset="68%" stop-color="#5b2c5c" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#2a243d" stop-opacity="0.5" />
+    </linearGradient>
+
+    
+    <linearGradient id="tileGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="2" y="2" width="916" height="100" rx="18" fill="#13111c" />
+  <rect x="2" y="2" width="916" height="100" rx="18" fill="url(#leftGlow)" />
+  <rect x="2" y="2" width="916" height="100" rx="18" stroke="url(#borderGrad)" stroke-width="2" />
+
+  
+  <line x1="28" y1="101" x2="620" y2="101" stroke="url(#bottomAccent)" stroke-width="1.5" stroke-linecap="round" />
+
+  
+  <rect x="24" y="24" width="56" height="56" rx="14" fill="#2e1830" stroke="#ff4d94" stroke-opacity="0.35" stroke-width="1.2" />
+
+  
+  <rect x="38" y="38" width="28" height="28" rx="6" fill="url(#tileGrad)" />
+  <line x1="47.3" y1="38" x2="47.3" y2="66" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.8" />
+  <line x1="56.6" y1="38" x2="56.6" y2="66" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.8" />
+  <line x1="38" y1="47.3" x2="66" y2="47.3" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.8" />
+  <line x1="38" y1="56.6" x2="66" y2="56.6" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.8" />
+  
+  <rect x="41" y="45" width="5.5" height="18" rx="1.2" fill="#84cc16" />
+  <rect x="49.2" y="51" width="5.5" height="12" rx="1.2" fill="#ec4899" />
+  <rect x="57.4" y="42" width="5.5" height="21" rx="1.2" fill="#3b82f6" />
+
+  
+  <text x="98" y="49" font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="0.2">GitHub Stats &amp; Activity</text>
+  <text x="98" y="72" font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="400" fill="#9ca3af">auto-refreshed every 6 hours</text>
+
+  
+  <text x="888" y="70" text-anchor="end" font-family="Segoe UI, Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="52" font-weight="800" fill="#3a2f4d" fill-opacity="0.65">09</text>
+</svg>
