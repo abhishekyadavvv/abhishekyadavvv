@@ -14,5 +14,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abhishekyadavvv&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&area_color=fe428e&hide_border=true&v=1" alt="Contribution Activity Graph" width="100%" />
+  <img src="./contribution-activity.svg" alt="Contribution Activity" width="100%" />
 </p>
