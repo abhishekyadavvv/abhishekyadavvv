@@ -1,8 +1,8 @@
-name: Update Contribution Chart
+name: Update Contribution Chart & Stats
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -28,9 +28,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/contribution_chart.py
 
-      - name: Commit and push updated chart
+      - name: Download latest Stats SVG
+        run: |
+          curl -fsSL "https://github-readme-stats.vercel.app/api?username=abhishekyadavvv&show_icons=true&rank_icon=github&hide_border=true&bg_color=141321&title_color=fe428e&text_color=a9fef7&icon_color=f8d847&custom_title=ABHISHEK%20YADAV's%20GitHub%20Stats" -o stats.svg
+
+      - name: Download latest Streak SVG
+        run: |
+          curl -fsSL "https://github-readme-streak-stats.herokuapp.com/?user=abhishekyadavvv&hide_border=true&background=141321&ring=fe428e&fire=fe428e&currStreakLabel=fe428e&sideLabels=a9fef7&currStreakNum=a9fef7&sideNums=a9fef7&dates=a9fef7" -o streak.svg
+
+      - name: Commit and push updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add contribution-activity.svg
-          git diff --staged --quiet || (git commit -m "Update contribution activity chart" && git push)
+          git add contribution-activity.svg stats.svg streak.svg
+          git diff --staged --quiet || (git commit -m "Update contribution chart, stats, and streak SVGs" && git push)
